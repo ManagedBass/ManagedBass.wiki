@@ -1,4 +1,3 @@
-# DX8 effect implementations
 DX8 effects are otherwise known as DirectX Media Object (DMO) effects, and as the name suggests, requires DirectX 8 (or above) to be installed. BASS provides 2 different implementations of DX8 effects, each with its advantages. The method used by a channel depends on whether `BassFlags.FX` is used in its creation.
 
 ## With BassFlags.FX

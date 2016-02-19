@@ -2,8 +2,8 @@ Criteria | Bass.Net | ManagedBass
 ---------|----------|-------------
 Licensing | Needs to be licensed for commercial use and a Registration Key to be applied to suppress popups | Free
 Source Code | Closed | Open Source
-Member Naming | C-style, e.g.`BassWma.BASS_WMA_EncodeOpenFile()` | C#-style, e.g. `BassWma.EncodeOpenFile()`
-Testing | Well tested | Not that well tested
+Member Naming | C-style, e.g.`Bass.BASS_StreamCreate(), Bass.BASS_StreamCreateFile(), Bass.BASS_StreamCreateURL(), Bass.BASS_StreamCreateFileUser()` | C#-style, e.g. `Bass.CreateStream()`.
+Testing | Well tested | Not that well tested. Need Help
 Documentation | Well documented | Not well documented. Need Help.
 Cross Platform | Multiple libraries to target different platforms | Intended to be a single library to target Windows, Xamarin.Android, Linux and OSX
 NuGet | No | Yes
