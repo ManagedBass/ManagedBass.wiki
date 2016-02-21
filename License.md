@@ -1,6 +1,8 @@
 # ManagedBass
 Copyright (c) 2016 [Mathew Sachin](https://github.com/MathewSachin)
 
+Bass and other Add-Ons are trademarks of their respective owners: **Un4Seen Bass - (c) Ian Luck**
+
 ## MIT License
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
