@@ -1,11 +1,11 @@
-- [Home](Home.md)
-- [ManagedBass vs Bass.Net](ManagedBass vs Bass.Net.md)
+- [Home](Home)
+- [ManagedBass vs Bass.Net](ManagedBass vs Bass.Net)
 
 
-- Conceptual
-    - [DX8 effect implementations](Conceptual/DX8 effect implementations.md)
-    - [Floating-point channels](Conceptual/Floating-point channels.md)
-    - [Matrix Mixing](Conceptual/Matrix Mixing.md)
-    - [Multi channel streams](Conceptual/Multi channel streams.md)
-    - [Speaker assignment flags](Conceptual/Speaker assignment flags.md)
-    - [What is a Channel?](Conceptual/What is a Channel.md)
+### Conceptual
+- [DX8 effect implementations](DX8 effect implementations)
+- [Floating-point channels](Floating-point channels)
+- [Matrix Mixing](Matrix Mixing)
+- [Multi channel streams](Multi channel streams)
+- [Speaker assignment flags](Speaker assignment flags)
+- [What is a Channel?](What is a Channel)
